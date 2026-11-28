@@ -1,0 +1,29 @@
+done Fuzzy (personalised)
+done Fuzzy (population, raw HR)
+done Fuzzy (no motion input)
+done Logistic Regression
+done Random Forest
+done XGBoost
+                                  AUC stress vs rest  Exercise misfire (%)  Rest false alarm (%)  Stress detected (%)  4-class accuracy (%)  4-class macro-F1  Stress vs self-report rho (median)  Intensity vs cycling cadence rho (median)  \
+Fuzzy (personalised)                           0.692                12.412                 9.754               38.684                60.920             0.445                               0.374                                      0.733   
+Fuzzy (population, raw HR)                     0.686                12.881                14.526               42.632                69.183             0.481                               0.385                                      0.879   
+Fuzzy (no motion input)                        0.741                78.767                16.070               51.316                66.591             0.435                               0.455                                      0.447   
+Logistic Regression (3 features)               0.701                85.012                28.561               62.895                58.328             0.462                               0.258                                        NaN   
+Random Forest (3 features)                     0.723                54.801                15.789               46.842                70.544             0.561                               0.370                                        NaN   
+XGBoost (3 features)                           0.709                43.013                22.316               50.789                65.651             0.532                               0.255                                        NaN   
+XGBoost (8 features)                           0.710                30.913                21.123               50.526                71.387             0.574                               0.386                                        NaN   
+
+                                  Intensity: sprint > aerobic (%subjects)  
+Fuzzy (personalised)                                               96.296  
+Fuzzy (population, raw HR)                                         85.185  
+Fuzzy (no motion input)                                            62.963  
+Logistic Regression (3 features)                                      NaN  
+Random Forest (3 features)                                            NaN  
+XGBoost (3 features)                                                  NaN  
+XGBoost (8 features)                                                  NaN  
+Wilcoxon p (exercise misfire vs personalised fuzzy): {'Fuzzy (population, raw HR)': np.float64(0.7221), 'Fuzzy (no motion input)': np.float64(0.0), 'Logistic Regression (3 features)': np.float64(0.0), 'Random Forest (3 features)': np.float64(0.0), 'XGBoost (3 features)': np.float64(0.0), 'XGBoost (8 features)': np.float64(0.0008)}
+           rest  stress  aerobic  anaerobic
+rest       1022     125      271          7
+stress      151     128       96          5
+aerobic     180     115      716        181
+anaerobic     6       0       69         14

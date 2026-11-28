@@ -1,0 +1,8 @@
+{
+ "Fuzzy (population, raw HR)": 0.7221076526150257,
+ "Fuzzy (no motion input)": 1.7333066441991056e-06,
+ "Logistic Regression (3 features)": 2.1108930153378587e-06,
+ "Random Forest (3 features)": 2.60016169142094e-06,
+ "XGBoost (3 features)": 2.60174464085567e-06,
+ "XGBoost (8 features)": 0.0008492294116545201
+}

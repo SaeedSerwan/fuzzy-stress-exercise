@@ -1,0 +1,19 @@
+{'split': 0, 'xgb8_4class': 0.872168284789644, 'fuzzy_4class': 0.7006472491909385, 'xgb8_stress_rest': 0.8476454293628809}
+{'split': 1, 'xgb8_4class': 0.8543689320388349, 'fuzzy_4class': 0.5533980582524272, 'xgb8_stress_rest': 0.8254847645429363}
+{'split': 2, 'xgb8_4class': 0.8770226537216829, 'fuzzy_4class': 0.6990291262135923, 'xgb8_stress_rest': 0.8559556786703602}
+{'split': 3, 'xgb8_4class': 0.8576051779935275, 'fuzzy_4class': 0.6941747572815534, 'xgb8_stress_rest': 0.817174515235457}
+{'split': 4, 'xgb8_4class': 0.8592233009708737, 'fuzzy_4class': 0.7184466019417476, 'xgb8_stress_rest': 0.8365650969529086}
+{'split': 5, 'xgb8_4class': 0.8511326860841424, 'fuzzy_4class': 0.6796116504854369, 'xgb8_stress_rest': 0.853185595567867}
+{'split': 6, 'xgb8_4class': 0.8656957928802589, 'fuzzy_4class': 0.5614886731391586, 'xgb8_stress_rest': 0.8476454293628809}
+{'split': 7, 'xgb8_4class': 0.8770226537216829, 'fuzzy_4class': 0.6990291262135923, 'xgb8_stress_rest': 0.8587257617728532}
+{'split': 8, 'xgb8_4class': 0.8527508090614887, 'fuzzy_4class': 0.7006472491909385, 'xgb8_stress_rest': 0.817174515235457}
+{'split': 9, 'xgb8_4class': 0.8559870550161812, 'fuzzy_4class': 0.6796116504854369, 'xgb8_stress_rest': 0.8282548476454293}
+split               4.500
+xgb8_4class         0.862
+fuzzy_4class        0.669
+xgb8_stress_rest    0.839
+dtype: float64 split               3.028
+xgb8_4class         0.010
+fuzzy_4class        0.060
+xgb8_stress_rest    0.016
+dtype: float64

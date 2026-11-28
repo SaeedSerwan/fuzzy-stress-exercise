@@ -1,0 +1,11 @@
+model,movement_per_person,seated,seated_n
+Logistic regression [4-class],0.0,0.0,17
+Gaussian NB [4-class],0.0,0.0,17
+Decision tree (depth 3) [4-class],0.3707136237256719,0.0,17
+k-NN (k = 15) [4-class],0.0,0.0,17
+SVM (RBF) [4-class],0.0,0.0,17
+MLP (32-16) [4-class],0.0,0.0,17
+Random forest [4-class],0.08643042350907519,17.647058823529413,17
+XGBoost [4-class],0.9411543740716134,35.294117647058826,17
+XGBoost (tuned) [4-class],0.3707136237256719,5.88235294117647,17
+Fuzzy (ours),0.3707136237256719,11.76470588235294,17

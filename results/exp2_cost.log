@@ -1,0 +1,8 @@
+                         us_per_window  parameters  rules
+Fuzzy system                 25.049598        12.0   13.0
+Logistic Regression           1.995003        16.0    NaN
+Random Forest                44.712041    147276.0    NaN
+XGBoost                      22.016735     27516.0    NaN
+MLP (32-16)                   2.688566       724.0    NaN
+SVM (RBF)                   228.727468     14772.0    NaN
+Decision tree (depth 3)       0.783103        15.0    NaN

@@ -1,0 +1,4 @@
+pred_Fuzzy_no_motion_input.csv [np.float64(78.767), 0.741, 66.591]
+pred_Fuzzy_personalised.csv [np.float64(12.412), 0.692, 60.92]
+pred_Fuzzy_population_raw_HR.csv [np.float64(12.881), 0.686, 69.183]
+pred_Logistic_Regression_3_features.csv [np.float64(85.012), 0.701, 58.328]
